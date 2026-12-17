@@ -1,0 +1,20 @@
+:root {
+    --color-accent: #d4ee4c;
+    --color-light-bg: #f1f7ee;
+    --color-bg: #e7f1d3;
+    --color-border: #adbfa7;
+    --color-text: #516246;
+}
+
+@font-face {
+    font-family: "Montserrat";
+    src: url(./assets/fonts/Montserrat.ttf);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family: "Montserrat";
+}
