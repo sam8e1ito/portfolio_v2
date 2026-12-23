@@ -1,0 +1,8 @@
+.link {
+    background-color: var(--color-bg);
+    transition: 0.3s;
+}
+
+.link:hover {
+    background-color: var(--color-accent);
+}

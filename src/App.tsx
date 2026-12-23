@@ -1,11 +1,14 @@
-import "./App.css";
+import { Header } from "./components/Header";
+import { HeroSection } from "./components/Sections/Hero/HeroSection";
 
-function App() {
+export default function App() {
     return (
         <>
-            <h2>Hello</h2>
+            <Header />
+            <main>
+                <HeroSection />
+                <h2>Main</h2>
+            </main>
         </>
     );
 }
-
-export default App;
