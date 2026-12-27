@@ -32,3 +32,11 @@ body {
     color: var(--color-text);
     font-family: "Montserrat";
 }
+
+hr {
+    max-width: 92.5%;
+    margin-left: auto;
+    margin-right: auto;
+    border-color: var(--color-text);
+    border-width: 2px;
+}

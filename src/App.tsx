@@ -1,5 +1,6 @@
 import { Header } from "./components/Header";
-import { HeroSection } from "./components/Sections/Hero/HeroSection";
+import { HeroSection } from "./components/Sections/Hero";
+import { StackSection } from "./components/Sections/Stack";
 
 export default function App() {
     return (
@@ -7,7 +8,10 @@ export default function App() {
             <Header />
             <main>
                 <HeroSection />
-                <h2>Main</h2>
+
+                <hr />
+
+                <StackSection />
             </main>
         </>
     );

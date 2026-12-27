@@ -50,7 +50,7 @@ export function HeroSection() {
                         </div>
                     </div>
 
-                    <div className='flex flex-col items-end gap-2.5 mt-10'>
+                    <div className='flex flex-col items-end gap-5 mt-10'>
                         <Button className='bg-accent text-text border-2 border-border active:bg-dark-accent active:text-text'>
                             My Work
                         </Button>
