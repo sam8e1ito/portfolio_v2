@@ -1,5 +1,7 @@
 import styles from "./index.module.css";
 import { Badge } from "../../Badge";
+import { Button } from "../../Button";
+import ExternalLink from "../../../assets/svg/external-link.svg?react";
 
 export function HeroSection() {
     return (
@@ -26,7 +28,7 @@ export function HeroSection() {
                     />
                 </svg>
                 <div className={styles.hero__content}>
-                    <p className='font-bold text-[36px] mb-[70px]'>
+                    <p className='font-bold text-[36px] mb-17.5'>
                         Samvel Symonian
                     </p>
                     <div className='grid grid-cols-2'>
@@ -46,6 +48,15 @@ export function HeroSection() {
                                 className='absolute right-0 top-1/2 -translate-y-1/2'
                             />
                         </div>
+                    </div>
+
+                    <div className='flex flex-col items-end gap-2.5 mt-10'>
+                        <Button className='bg-accent text-text border-2 border-border active:bg-dark-accent active:text-text'>
+                            My Work
+                        </Button>
+                        <Button>
+                            Contact Me <ExternalLink />
+                        </Button>
                     </div>
                 </div>
             </section>
